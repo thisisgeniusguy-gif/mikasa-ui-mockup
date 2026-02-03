@@ -1,0 +1,205 @@
+/* Home.css */
+
+.Home-container {
+    width: 100%;
+}
+
+.banner-component {
+    width: 100%;
+}
+
+.content-section {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 0;
+    border: 8px solid black;
+}
+
+.latest-promo-items {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border-top: 2px solid #d0d0d0;
+    width: 100%;
+}
+.latest-promo-items .separator {
+    border-right: 1px solid #e0e0e0;
+}
+
+.item-1,
+.item-2,
+.item-3 {
+    height:180px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 25px;
+    position: relative;
+}
+
+.item-3 {
+    background-position: right bottom;
+    background-size: 250px 180px;
+    display: flex;
+    flex-direction: row;
+    border-right: none;
+    width: 500px;
+}
+.item-3 .item-contents {
+    width:60%;
+    word-wrap: break-word;
+}
+
+
+.latest-promo-items .item-title {
+    font-size: 18px;
+    font-weight: 100;
+    padding: 0;
+    color: #9b9b9b;
+    line-height: 1.4;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.latest-promo-items .item-title p {
+    margin: 0;
+}
+
+.latest-promo-items .content {
+    font-size: 12px;
+    color: #c9c6c6;
+    line-height: 1.6;
+    padding: 0;
+    display: block;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.latest-promo-items .shop-now-button {
+    font-size: 14px;
+    color: #707070;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 5px 0 20px 0;
+    text-align: left;
+    transition: color 0.2s;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.item-1 .shop-now-button,.item-2 .shop-now-button{
+    text-align: end;
+}
+
+.latest-promo-items .shop-now-button:hover {
+    color: #8b4513;
+}
+
+/* Background image positioning - images appear at bottom */
+.item-1 {
+    background-size: 300px 150px;
+    background-position: center bottom 20px;
+}
+
+.item-2 {
+    background-size: 400px 150px;
+    background-position: center bottom 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1024px) {
+    .item-1 {
+        padding: 10px;
+        background-size: 200px 100px;
+        width: auto;
+        height: 200px;
+    }
+    .item-2 {
+        padding: 10px;
+        background-size: 300px 100px;
+        height: 200px;
+        border-right: none;
+    }
+
+    .item-3 {
+        background-size: 150px 130px;
+        height: 200px;
+        border-top: 1px solid #e0e0e0;
+        border-right: none;
+    }
+    .item-1 .content {
+    text-align: right;
+}
+    
+}
+
+@media (max-width: 768px) {
+    .latest-promo-items {
+        flex-direction: column;
+    }
+    .item-1 .content{
+        text-align: left;
+    }
+
+    .item-1,
+    .item-2,
+    .item-3 {
+        border-right: none;
+        border-bottom: 1px solid #e0e0e0;
+        padding: 25px 20px;
+        padding-bottom: 140px;
+        background-size: auto 110px;
+        background-position: center bottom 15px;
+    }
+
+    .item-3 {
+        width: auto;
+        background-position: right bottom;
+        border-bottom: none;
+    }
+
+    .latest-promo-items .item-title {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .latest-promo-items .content {
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .latest-promo-items .shop-now-button {
+        text-align: left;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .item-1,
+    .item-2,
+    .item-3 {
+        padding: 20px 15px;
+        padding-bottom: 120px;
+        background-position: center bottom 10px;
+    }
+    .item-3 {
+        width: auto;
+        flex-direction: column;
+        background-position: right bottom;
+    }
+    .item-empty-space {
+        display: none;
+    }
+
+    .latest-promo-items .item-title {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    .latest-promo-items .content {
+        font-size: 11px;
+        margin-bottom: 12px;
+    }
+
+    .latest-promo-items .shop-now-button {
+        font-size: 11px;
+    }
+}
